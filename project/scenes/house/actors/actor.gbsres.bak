@@ -1,0 +1,138 @@
+{
+  "_resourceType": "actor",
+  "id": "566c8812-a204-45b5-b93a-c113c10c20de",
+  "_index": 0,
+  "symbol": "actor_13",
+  "prefabId": "",
+  "name": "",
+  "x": 12,
+  "y": 5,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "40dcd163-9f72-4861-8131-b01eb9baa000",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "13"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": false,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Ah salamat anak!",
+                "Nabuhay muli si \nLolo"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30,
+              "__collapse": true
+            },
+            "id": "a7954f60-38d9-4032-9c74-244b9a38d35c"
+          }
+        ],
+        "false": []
+      },
+      "id": "63ea639f-749e-4147-a9fc-0a303763534c"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "5"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": true,
+        "__collapse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Ah salamat anak!",
+                "Nabuhay muli si \nLolo"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "5ed777a8-7d66-4fa6-a252-29a9e66f9a9b"
+          }
+        ],
+        "false": []
+      },
+      "id": "693c7afa-d570-48e9-ac56-728196d2ec3c"
+    },
+    {
+      "id": "94a866d1-d4cd-485b-8519-364104412bdb",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "Anak, May sakit ako.",
+          "Mag hanap ka ng gamot sa labas."
+        ],
+        "__collapse": true
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

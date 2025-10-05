@@ -1,0 +1,181 @@
+{
+  "_resourceType": "actor",
+  "id": "15d7cf30-df3a-427b-883a-996b605edb40",
+  "_index": 2,
+  "symbol": "actor_9",
+  "prefabId": "",
+  "name": "",
+  "x": 9,
+  "y": 7,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "e20ce140-53a5-4b1b-9964-138ba0c86925",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "353bee92-fd23-468b-bf09-99a098d1629d",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "O Bata, bakit \nka bumisita?",
+          "Alam mo naman \nna hindi madalas",
+          "akong magkaroon ng bisita!",
+          "Ah may sakit ang \nlolo mo?",
+          "Sige tutulungan \nkita!",
+          "Ibigay mo saakin ",
+          "ang isa sa dalwa;",
+          "isang buhay na\n pusa, ",
+          "O, ibigay mo \nsaakin ang isang",
+          "sunog na piraso ng\npuno",
+          "Ibigay mo saakin\nang isa sa mga ito,",
+          "at bibigyan kita ng \ngamot."
+        ]
+      }
+    },
+    {
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "0",
+        "value": {
+          "type": "true"
+        },
+        "__collapse": false
+      },
+      "id": "016ff860-0d18-465c-9a76-f51453831e2a"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "2"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Ah so pinili\nmo ang pusa!",
+                "Prinito ang pusa",
+                "Sayo na ang gamot!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "d75e1c84-659a-4d37-80f8-dda59d81963f"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "13",
+              "value": {
+                "type": "true"
+              },
+              "__collapse": false
+            },
+            "id": "20f2a575-0a1a-4215-ba57-9b9a816c1169"
+          }
+        ],
+        "false": []
+      },
+      "id": "8fa2a1cb-563b-46cc-b506-96c35508857c"
+    },
+    {
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "eq",
+          "valueA": {
+            "type": "variable",
+            "value": "4"
+          },
+          "valueB": {
+            "type": "true"
+          }
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "Ah salamat sa \npiraso ng",
+                "matangdang puno.",
+                "Itinapon ang \nbinigay mo",
+                "Itinapon sayo ang\ngamot",
+                "Nasayo na ang\ngamot!",
+                "Layas!"
+              ],
+              "__section": "text",
+              "avatarId": "",
+              "minHeight": 4,
+              "maxHeight": 7,
+              "textX": 1,
+              "textY": 1,
+              "textHeight": 5,
+              "position": "bottom",
+              "clearPrevious": true,
+              "showFrame": "true",
+              "speedIn": -1,
+              "speedOut": -1,
+              "closeWhen": "key",
+              "closeButton": "a",
+              "closeDelayTime": 0.5,
+              "closeDelayFrames": 30
+            },
+            "id": "6179e201-2c68-4fe1-9c74-008be7d21421"
+          },
+          {
+            "command": "EVENT_SET_VALUE",
+            "args": {
+              "variable": "5",
+              "value": {
+                "type": "true"
+              }
+            },
+            "id": "fdf10b72-cc28-4297-81e7-a77b3722137c"
+          }
+        ],
+        "false": []
+      },
+      "id": "dd712ac0-2662-4bf8-8955-bede17a67be6"
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}
